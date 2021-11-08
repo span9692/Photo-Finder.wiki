@@ -1,4 +1,10 @@
 # MVP
-* users can book a photographer
-* users can leave reviews on photographers
-* users can rate the photographers and the photos in their portfolio
+*Users can create an account, log in, and have full access to the website
+
+*Users can create, update, and delete appointments
+
+*Users can create, update, and delete their reviews
+
+*Users can search for photographers
+
+*Users can browse through photographer portfolios
